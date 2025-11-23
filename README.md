@@ -522,7 +522,7 @@ npm run test:coverage  # Run tests with coverage
 
 | Variable    | Description                               | Default     |
 | ----------- | ----------------------------------------- | ----------- |
-| PORT        | Server port                               | 3000        |
+| PORT        | Server port                               | 8080        |
 | NODE_ENV    | Environment (development/test/production) | development |
 | DB_HOST     | PostgreSQL host                           | localhost   |
 | DB_PORT     | PostgreSQL port                           | 5432        |
