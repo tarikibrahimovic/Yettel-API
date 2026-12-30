@@ -45,3 +45,4 @@ Thumbs.db
 
 # MongoDB local data (if using local MongoDB)
 /data/db
+.env
